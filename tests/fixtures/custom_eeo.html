@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Custom EEO Equal Opportunity</title>
+</head>
+<body>
+  <form id="eeo-form">
+    <div className="eeo-section">
+      <label for="eeo-gender">Gender Identity</label>
+      <select id="eeo-gender" name="eeoGender">
+        <option value="">Select...</option>
+        <option value="Male">Male</option>
+        <option value="Female">Female</option>
+        <option value="Decline">Decline to Self-Identify</option>
+      </select>
+    </div>
+
+    <div className="eeo-section">
+      <label for="eeo-race">Race / Ethnic Background</label>
+      <select id="eeo-race" name="eeoRace">
+        <option value="">Select...</option>
+        <option value="White">White</option>
+        <option value="Asian">Asian</option>
+        <option value="Decline">I Choose Not To Disclose</option>
+      </select>
+    </div>
+
+    <div className="eeo-section">
+      <label for="eeo-veteran">Protected Veteran Status</label>
+      <select id="eeo-veteran" name="eeoVeteran">
+        <option value="">Select...</option>
+        <option value="No">I am not a protected veteran</option>
+        <option value="Yes">I identify as one or more of the classifications of protected veteran</option>
+        <option value="Decline">I decline to disclose</option>
+      </select>
+    </div>
+  </form>
+</body>
+</html>

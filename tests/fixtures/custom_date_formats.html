@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Custom Date Formats</title>
+</head>
+<body>
+  <form id="date-form">
+    <div className="field">
+      <label for="start-date-native">Start Date (Native)</label>
+      <input type="date" id="start-date-native" name="startDateNative" />
+    </div>
+    <div className="field">
+      <label for="start-date-text">Start Date (MM/YYYY)</label>
+      <input type="text" id="start-date-text" name="startDateText" placeholder="MM/YYYY" />
+    </div>
+    <div className="field">
+      <label for="start-month">Start Month</label>
+      <select id="start-month" name="startMonth">
+        <option value="01">January</option>
+        <option value="02">February</option>
+        <option value="03">March</option>
+        <option value="04">April</option>
+        <option value="05">May</option>
+        <option value="06">June</option>
+        <option value="07">July</option>
+        <option value="08">August</option>
+        <option value="09">September</option>
+        <option value="10">October</option>
+        <option value="11">November</option>
+        <option value="12">December</option>
+      </select>
+      <label for="start-year">Start Year</label>
+      <input type="text" id="start-year" name="startYear" placeholder="YYYY" />
+    </div>
+  </form>
+</body>
+</html>

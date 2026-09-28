@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+
+# Build output (vite / crxjs)
+dist/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Extension signing keys / packed builds
+*.pem
+*.crx
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# Test artifacts
+coverage/
+test-results/
+playwright-report/
+.vitest/
+
+# TypeScript incremental build info
+*.tsbuildinfo
+
+# Editor & OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
+*.orig

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Lever Job Application</title>
+</head>
+<body>
+  <div className="application-page">
+    <h2>Apply for Frontend Developer</h2>
+    <form id="application-form">
+      <div className="application-question">
+        <label>Full Name</label>
+        <input type="text" name="name" placeholder="Full name" required />
+      </div>
+
+      <div className="application-question">
+        <label>Email</label>
+        <input type="email" name="email" placeholder="Email address" required />
+      </div>
+
+      <div className="application-question">
+        <label>Phone</label>
+        <input type="tel" name="phone" placeholder="Phone number" />
+      </div>
+
+      <div className="application-question">
+        <label>Current Company</label>
+        <input type="text" name="org" placeholder="Current company" />
+      </div>
+
+      <div className="application-question">
+        <label>LinkedIn URL</label>
+        <input type="url" name="urls[LinkedIn]" placeholder="LinkedIn profile" />
+      </div>
+
+      <div className="application-question">
+        <label>GitHub URL</label>
+        <input type="url" name="urls[GitHub]" placeholder="GitHub profile" />
+      </div>
+
+      <div className="application-question">
+        <label>Portfolio URL</label>
+        <input type="url" name="urls[Portfolio]" placeholder="Portfolio" />
+      </div>
+
+      <div className="application-question">
+        <label>Are you authorized to work in the United States?</label>
+        <div className="radio-group">
+          <label><input type="radio" name="cards[work_auth]" value="Yes" /> Yes</label>
+          <label><input type="radio" name="cards[work_auth]" value="No" /> No</label>
+        </div>
+      </div>
+
+      <div className="application-question">
+        <label>Will you now or in the future require visa sponsorship?</label>
+        <div className="radio-group">
+          <label><input type="radio" name="cards[sponsorship]" value="Yes" /> Yes</label>
+          <label><input type="radio" name="cards[sponsorship]" value="No" /> No</label>
+        </div>
+      </div>
+
+      <div className="application-question">
+        <label>Additional Information / Cover Letter</label>
+        <textarea name="comments" rows="4"></textarea>
+      </div>
+
+      <button type="submit">Submit Application</button>
+    </form>
+  </div>
+</body>
+</html>

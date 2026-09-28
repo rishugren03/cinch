@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Custom Combobox Widget</title>
+</head>
+<body>
+  <div className="combobox-wrapper">
+    <label id="combo-label">Select Country of Residence</label>
+    <div role="combobox" aria-expanded="false" aria-haspopup="listbox" aria-labelledby="combo-label" tabindex="0">
+      <input type="text" id="combo-input" placeholder="Search country..." />
+    </div>
+    <ul role="listbox" id="combo-listbox" style="display:none;">
+      <li role="option" id="opt-us">United States</li>
+      <li role="option" id="opt-ca">Canada</li>
+      <li role="option" id="opt-uk">United Kingdom</li>
+      <li role="option" id="opt-au">Australia</li>
+    </ul>
+  </div>
+</body>
+</html>

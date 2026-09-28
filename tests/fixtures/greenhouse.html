@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Greenhouse Application Form</title>
+</head>
+<body>
+  <form id="application_form" action="/applications" method="post" enctype="multipart/form-data">
+    <h2>Apply for Software Engineer</h2>
+    
+    <div className="field">
+      <label for="first_name">First Name <span className="required">*</span></label>
+      <input type="text" id="first_name" name="first_name" autocomplete="given-name" required />
+    </div>
+
+    <div className="field">
+      <label for="last_name">Last Name <span className="required">*</span></label>
+      <input type="text" id="last_name" name="last_name" autocomplete="family-name" required />
+    </div>
+
+    <div className="field">
+      <label for="email">Email <span className="required">*</span></label>
+      <input type="email" id="email" name="email" autocomplete="email" required />
+    </div>
+
+    <div className="field">
+      <label for="phone">Phone</label>
+      <input type="tel" id="phone" name="phone" autocomplete="tel" />
+    </div>
+
+    <div className="field">
+      <label for="resume">Resume / CV <span className="required">*</span></label>
+      <input type="file" id="resume" name="resume" required />
+    </div>
+
+    <div className="field">
+      <label for="job_application_answers_attributes_0_text_value">LinkedIn Profile URL</label>
+      <input type="url" id="job_application_answers_attributes_0_text_value" name="job_application_answers_attributes[0][text_value]" />
+    </div>
+
+    <div className="field">
+      <label for="job_application_answers_attributes_1_text_value">GitHub URL</label>
+      <input type="url" id="job_application_answers_attributes_1_text_value" name="job_application_answers_attributes[1][text_value]" />
+    </div>
+
+    <div className="field">
+      <label for="education_school">School / University</label>
+      <input type="text" id="education_school" name="education_school" />
+    </div>
+
+    <div className="field">
+      <label for="education_degree">Degree</label>
+      <select id="education_degree" name="education_degree">
+        <option value="">Select Degree...</option>
+        <option value="Bachelor's Degree">Bachelor's Degree</option>
+        <option value="Master's Degree">Master's Degree</option>
+        <option value="Doctorate">Doctorate</option>
+      </select>
+    </div>
+
+    <div className="field">
+      <label for="gender">Gender</label>
+      <select id="gender" name="gender">
+        <option value="Decline to Self-Identify">Decline to Self-Identify</option>
+        <option value="Female">Female</option>
+        <option value="Male">Male</option>
+      </select>
+    </div>
+
+    <button type="submit" id="submit_app">Submit Application</button>
+  </form>
+</body>
+</html>

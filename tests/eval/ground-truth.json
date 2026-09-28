@@ -1,0 +1,28 @@
+{
+  "greenhouse.html": {
+    "first_name": "Jane",
+    "last_name": "Doe",
+    "email": "jane.doe@example.com",
+    "phone": "+15550000000",
+    "job_application_answers_attributes_0_text_value": "https://linkedin.com/in/janedoe",
+    "job_application_answers_attributes_1_text_value": "https://github.com/janedoe",
+    "education_degree": "Bachelor's Degree",
+    "gender": "Decline to Self-Identify"
+  },
+  "lever.html": {
+    "name": "Jane Doe",
+    "email": "jane.doe@example.com",
+    "phone": "+15550000000",
+    "org": "Acme Inc",
+    "urls[LinkedIn]": "https://linkedin.com/in/janedoe",
+    "urls[GitHub]": "https://github.com/janedoe"
+  },
+  "workday.html": {
+    "input-1": "Jane",
+    "input-2": "Doe",
+    "input-3": "jane.doe@example.com",
+    "input-4": "+15550000000",
+    "input-8": "Senior Engineer",
+    "input-9": "Acme Inc"
+  }
+}

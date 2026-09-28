@@ -1,0 +1,13 @@
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+@import '../ui/theme.css';
+
+body {
+  width: 360px;
+  max-height: 580px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  background-color: var(--bg);
+  color: var(--text);
+}

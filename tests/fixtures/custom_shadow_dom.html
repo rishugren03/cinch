@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Custom Shadow DOM Form</title>
+</head>
+<body>
+  <div id="host-element"></div>
+  <script>
+    const host = document.getElementById('host-element');
+    const shadow = host.attachShadow({ mode: 'open' });
+    shadow.innerHTML = `
+      <form id="shadow-form">
+        <label for="shadow-email">Email Address inside Shadow Root</label>
+        <input type="email" id="shadow-email" name="shadowEmail" />
+        <label for="shadow-phone">Phone Number</label>
+        <input type="tel" id="shadow-phone" name="shadowPhone" />
+      </form>
+    `;
+  </script>
+</body>
+</html>
