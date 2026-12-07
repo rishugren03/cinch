@@ -1,13 +1,13 @@
 # Cinch
 
 <p align="center">
-  <a href="assets/cinch-demo.mp4">
-    <img src="assets/cinch-demo-preview.gif" alt="Cinch demo: upload a resume, scan a job page, and fill the form" width="900">
+  <a href="https://www.youtube.com/watch?v=VWPFGgtttOc">
+    <img src="https://img.youtube.com/vi/VWPFGgtttOc/maxresdefault.jpg" alt="Watch the 60-second Cinch demo on YouTube" width="900">
   </a>
 </p>
 
 <p align="center">
-  <a href="assets/cinch-demo.mp4"><strong>Watch the full 60-second narrated demo</strong></a>
+  <a href="https://www.youtube.com/watch?v=VWPFGgtttOc"><strong>Watch the 60-second demo on YouTube</strong></a>
 </p>
 
 A Chrome extension that fills job application forms for you. Upload a resume once, and Cinch extracts a structured candidate profile, keeps the file on hand, and autofills any ATS form (Greenhouse, Lever, Workday, Taleo, BambooHR, Ashby, iCIMS, SmartRecruiters, and similar) in one click.
